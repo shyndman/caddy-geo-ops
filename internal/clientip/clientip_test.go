@@ -7,8 +7,8 @@ import (
 	"testing"
 
 	"github.com/caddyserver/caddy/v2/modules/caddyhttp"
-	"github.com/stretchr/testify/assert"
 	"github.com/shyndman/caddy-geo-ops/internal/clientip"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestFromRequest(t *testing.T) {

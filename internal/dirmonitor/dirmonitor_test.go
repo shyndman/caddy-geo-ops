@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/shyndman/caddy-geo-ops/internal/dirmonitor"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/shyndman/caddy-geo-ops/internal/dirmonitor"
 	"go.uber.org/zap/zaptest"
 )
 

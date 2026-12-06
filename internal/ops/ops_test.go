@@ -6,11 +6,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/shyndman/caddy-geo-ops/internal/db"
 	"github.com/shyndman/caddy-geo-ops/internal/ops"
 	"github.com/shyndman/caddy-geo-ops/internal/update"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 	"go.uber.org/zap/zaptest"
 )
 

@@ -4,8 +4,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/shyndman/caddy-geo-ops/internal/replacers"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestFlatten(t *testing.T) {

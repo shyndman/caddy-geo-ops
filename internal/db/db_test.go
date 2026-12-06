@@ -3,8 +3,8 @@ package db_test
 import (
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/shyndman/caddy-geo-ops/internal/db"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestKey(t *testing.T) {

@@ -16,9 +16,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/shyndman/caddy-geo-ops/internal/db"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/shyndman/caddy-geo-ops/internal/db"
 	"go.uber.org/zap/zaptest"
 )
 
