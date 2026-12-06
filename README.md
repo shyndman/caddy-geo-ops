@@ -10,6 +10,10 @@
 [![Latest release](https://img.shields.io/github/v/release/ubiuser/caddy-geo-ops?sort=semver)](https://github.com/ubiuser/caddy-geo-ops/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> **Fork note:** This fork adds [`caddy-l4`](https://github.com/mholt/caddy-l4) support via
+> an optional `l4/` sub-module providing the `layer4.matchers.geo_ops` connection matcher.
+> See [Layer 4 matcher (caddy-l4)](#layer-4-matcher-caddy-l4).
+
 A [Caddy](https://caddyserver.com) plugin for IP geolocation. It loads MaxMind **GeoIP2 /
 GeoLite2**, **DB-IP**, and **IP2Location** `.mmdb` databases and gives you:
 
@@ -45,6 +49,7 @@ All three share one set of in-memory databases, owned by a Caddy **app**.
   - [Field reference by edition](#field-reference-by-edition)
 - [The handler](#the-handler)
 - [The matcher](#the-matcher)
+- [Layer 4 matcher (caddy-l4)](#layer-4-matcher-caddy-l4)
 - [Examples](#examples)
 - [CEL expression examples](#cel-expression-examples)
 - [A complete Caddyfile](#a-complete-caddyfile)
@@ -478,6 +483,70 @@ Inline form (single condition):
 
 ```caddyfile
 @us geo_ops geoip2-country.country.iso_code US
+```
+
+At least one condition is required.
+
+---
+
+## Layer 4 matcher (caddy-l4)
+
+This fork includes an optional Go sub-module in [`l4/`](l4/) that registers the
+`layer4.matchers.geo_ops` connection matcher for
+[`caddy-l4`](https://github.com/mholt/caddy-l4). Keeping it in a separate sub-module keeps
+`caddy-l4` and its transitive dependencies out of the root `go.mod`.
+
+Build Caddy with both `caddy-l4` and the `l4` sub-module from a local checkout:
+
+```sh
+xcaddy build \
+	--with github.com/mholt/caddy-l4 \
+	--with github.com/ubiuser/caddy-geo-ops=. \
+	--with github.com/ubiuser/caddy-geo-ops/l4=./l4
+```
+
+Verify the module is registered:
+
+```sh
+./caddy list-modules | grep geo_ops
+# geo_ops
+# http.handlers.geo_ops
+# http.matchers.geo_ops
+# layer4.matchers.geo_ops
+```
+
+The Layer 4 matcher shares the same `geo_ops` app and condition semantics as
+[The matcher](#the-matcher) (**AND** across fields, **OR** within a field's values, field
+names without the `geo.` prefix). At Layer 4, the client IP is taken from the connection's
+`RemoteAddr()` (which also reflects wrapped connections such as `proxy_protocol`);
+connections without a valid IP address (such as Unix sockets) do not match.
+
+Block and inline Caddyfile forms:
+
+```caddyfile
+{
+	geo_ops {
+		db_path /var/lib/geoip
+	}
+
+	layer4 {
+		:443 {
+			@northAmerica {
+				geo_ops {
+					geoip2-country.country.iso_code US CA MX
+				}
+			}
+
+			@us {
+				geo_ops geoip2-country.country.iso_code US
+			}
+
+			route @northAmerica {
+				proxy 10.0.0.1:443
+			}
+		}
+	}
+}
 ```
 
 At least one condition is required.
