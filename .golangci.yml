@@ -4815,7 +4815,7 @@ formatters:
       # https://github.com/mvdan/gofumpt
       # Module path which contains the source code being formatted.
       # Default: ""
-      module-path: github.com/ubiuser/caddy-geo-ops
+      module-path: github.com/shyndman/caddy-geo-ops
 
       # Extra formatting rules.
       extra:
@@ -4840,7 +4840,7 @@ formatters:
       # with the given prefixes are grouped after 3rd-party packages.
       # Default: []
       local-prefixes:
-        - github.com/ubiuser/caddy-geo-ops
+        - github.com/shyndman/caddy-geo-ops
 
     golines:
       # https://github.com/segmentio/golines

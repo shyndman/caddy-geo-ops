@@ -1,13 +1,13 @@
 # caddy-geo-ops
 
-[![CI](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/ci.yml/badge.svg)](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/ci.yml)
-[![Security](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/security.yml/badge.svg)](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/security.yml)
-[![CodeQL](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/codeql.yml/badge.svg)](https://github.com/ubiuser/caddy-geo-ops/actions/workflows/codeql.yml)
+[![CI](https://github.com/shyndman/caddy-geo-ops/actions/workflows/ci.yml/badge.svg)](https://github.com/shyndman/caddy-geo-ops/actions/workflows/ci.yml)
+[![Security](https://github.com/shyndman/caddy-geo-ops/actions/workflows/security.yml/badge.svg)](https://github.com/shyndman/caddy-geo-ops/actions/workflows/security.yml)
+[![CodeQL](https://github.com/shyndman/caddy-geo-ops/actions/workflows/codeql.yml/badge.svg)](https://github.com/shyndman/caddy-geo-ops/actions/workflows/codeql.yml)
 [![codecov](https://codecov.io/gh/ubiuser/caddy-geo-ops/graph/badge.svg)](https://codecov.io/gh/ubiuser/caddy-geo-ops)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/ubiuser/caddy-geo-ops/badge)](https://scorecard.dev/viewer/?uri=github.com/ubiuser/caddy-geo-ops)
-[![Go Reference](https://pkg.go.dev/badge/github.com/ubiuser/caddy-geo-ops.svg)](https://pkg.go.dev/github.com/ubiuser/caddy-geo-ops)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/shyndman/caddy-geo-ops/badge)](https://scorecard.dev/viewer/?uri=github.com/shyndman/caddy-geo-ops)
+[![Go Reference](https://pkg.go.dev/badge/github.com/shyndman/caddy-geo-ops.svg)](https://pkg.go.dev/github.com/shyndman/caddy-geo-ops)
 [![golangci-lint](https://img.shields.io/badge/lint-golangci--lint-4b9fd5)](.golangci.yml)
-[![Latest release](https://img.shields.io/github/v/release/ubiuser/caddy-geo-ops?sort=semver)](https://github.com/ubiuser/caddy-geo-ops/releases)
+[![Latest release](https://img.shields.io/github/v/release/ubiuser/caddy-geo-ops?sort=semver)](https://github.com/shyndman/caddy-geo-ops/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **Fork note:** This fork adds [`caddy-l4`](https://github.com/mholt/caddy-l4) support via
@@ -68,10 +68,10 @@ Caddy plugins are compiled into the Caddy binary with
 
 ```sh
 # Latest tagged release:
-xcaddy build --with github.com/ubiuser/caddy-geo-ops
+xcaddy build --with github.com/shyndman/caddy-geo-ops
 
 # Or pin a specific version (recommended for reproducible builds):
-xcaddy build --with github.com/ubiuser/caddy-geo-ops@v1.0.0
+xcaddy build --with github.com/shyndman/caddy-geo-ops@v1.0.0
 ```
 
 Versions are the project's git tags (e.g. `v1.0.0`), served by the Go module proxy — pin one
@@ -501,8 +501,8 @@ Build Caddy with both `caddy-l4` and the `l4` sub-module from a local checkout:
 ```sh
 xcaddy build \
 	--with github.com/mholt/caddy-l4 \
-	--with github.com/ubiuser/caddy-geo-ops=. \
-	--with github.com/ubiuser/caddy-geo-ops/l4=./l4
+	--with github.com/shyndman/caddy-geo-ops=. \
+	--with github.com/shyndman/caddy-geo-ops/l4=./l4
 ```
 
 Verify the module is registered:

@@ -8,7 +8,7 @@ placeholders, handler/matcher and CEL examples), see [README.md](README.md).
 A Caddy plugin for geo-location: an `http.handler` and an `http.matcher`, plus value
 placeholders, backed by a shared Caddy **app** that owns the geo-IP databases.
 
-Module path: `github.com/ubiuser/caddy-geo-ops` (Go 1.27).
+Module path: `github.com/shyndman/caddy-geo-ops` (Go 1.27).
 
 ## Requirements
 
@@ -209,7 +209,7 @@ Dependencies are pinned to published versions, so building into Caddy with `xcad
 no replace flags:
 
 ```sh
-xcaddy build --with github.com/ubiuser/caddy-geo-ops=.
+xcaddy build --with github.com/shyndman/caddy-geo-ops=.
 ./caddy run --config ./Caddyfile
 ```
 

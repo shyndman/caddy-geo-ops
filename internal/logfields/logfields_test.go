@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/ubiuser/caddy-geo-ops/internal/logfields"
+	"github.com/shyndman/caddy-geo-ops/internal/logfields"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

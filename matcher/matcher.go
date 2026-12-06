@@ -13,9 +13,9 @@ import (
 	"github.com/caddyserver/caddy/v2"
 	"github.com/caddyserver/caddy/v2/caddyconfig/caddyfile"
 	"github.com/caddyserver/caddy/v2/modules/caddyhttp"
-	"github.com/ubiuser/caddy-geo-ops/app"
-	"github.com/ubiuser/caddy-geo-ops/internal/clientip"
-	"github.com/ubiuser/caddy-geo-ops/internal/logfields"
+	"github.com/shyndman/caddy-geo-ops/app"
+	"github.com/shyndman/caddy-geo-ops/internal/clientip"
+	"github.com/shyndman/caddy-geo-ops/internal/logfields"
 	"go.uber.org/zap"
 )
 

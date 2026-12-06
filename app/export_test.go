@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/ubiuser/caddy-geo-ops/internal/ops"
+	"github.com/shyndman/caddy-geo-ops/internal/ops"
 )
 
 // SetOps allows tests to inject the Ops instance after the app is built.

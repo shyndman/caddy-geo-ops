@@ -15,7 +15,7 @@ XCADDY        ?= xcaddy
 GOVULNCHECK   ?= $(GO) run golang.org/x/vuln/cmd/govulncheck@latest
 GITLEAKS      ?= $(GO) run github.com/zricethezav/gitleaks/v8@latest
 COVERPROFILE  ?= coverage.out
-MODULE        := github.com/ubiuser/caddy-geo-ops
+MODULE        := github.com/shyndman/caddy-geo-ops
 SUBMODULE     := MaxMind-DB
 
 .DEFAULT_GOAL := help

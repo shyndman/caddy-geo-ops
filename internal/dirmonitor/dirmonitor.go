@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/fsnotify/fsnotify"
-	"github.com/ubiuser/caddy-geo-ops/internal/logfields"
+	"github.com/shyndman/caddy-geo-ops/internal/logfields"
 	"go.uber.org/zap"
 )
 

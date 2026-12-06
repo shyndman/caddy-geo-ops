@@ -11,8 +11,8 @@ import (
 	"github.com/caddyserver/caddy/v2/modules/caddyhttp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/ubiuser/caddy-geo-ops/app"
-	"github.com/ubiuser/caddy-geo-ops/matcher"
+	"github.com/shyndman/caddy-geo-ops/app"
+	"github.com/shyndman/caddy-geo-ops/matcher"
 	"go.uber.org/zap/zaptest"
 )
 

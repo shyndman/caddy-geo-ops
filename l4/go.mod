@@ -1,17 +1,17 @@
-module github.com/ubiuser/caddy-geo-ops/l4
+module github.com/shyndman/caddy-geo-ops/l4
 
 go 1.27.3
 
 // Separate module so the root plugin's go.mod stays free of caddy-l4 and its
 // transitive dependency tree. The root plugin is sourced from the parent
 // directory for local development.
-replace github.com/ubiuser/caddy-geo-ops => ../
+replace github.com/shyndman/caddy-geo-ops => ../
 
 require (
 	github.com/caddyserver/caddy/v2 v2.11.7
 	github.com/mholt/caddy-l4 v0.1.3
 	github.com/stretchr/testify v1.12.1
-	github.com/ubiuser/caddy-geo-ops v0.0.0
+	github.com/shyndman/caddy-geo-ops v0.0.0
 	go.uber.org/zap v1.28.0
 )
 

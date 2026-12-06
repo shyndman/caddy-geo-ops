@@ -10,8 +10,8 @@ import (
 	"github.com/mholt/caddy-l4/layer4"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/ubiuser/caddy-geo-ops/app"
-	"github.com/ubiuser/caddy-geo-ops/l4"
+	"github.com/shyndman/caddy-geo-ops/app"
+	"github.com/shyndman/caddy-geo-ops/l4"
 	"go.uber.org/zap/zaptest"
 )
 

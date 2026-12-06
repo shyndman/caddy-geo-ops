@@ -8,9 +8,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/ubiuser/caddy-geo-ops/internal/db"
-	"github.com/ubiuser/caddy-geo-ops/internal/ops"
-	"github.com/ubiuser/caddy-geo-ops/internal/update"
+	"github.com/shyndman/caddy-geo-ops/internal/db"
+	"github.com/shyndman/caddy-geo-ops/internal/ops"
+	"github.com/shyndman/caddy-geo-ops/internal/update"
 	"go.uber.org/zap/zaptest"
 )
 

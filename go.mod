@@ -1,4 +1,4 @@
-module github.com/ubiuser/caddy-geo-ops
+module github.com/shyndman/caddy-geo-ops
 
 go 1.27.3
 

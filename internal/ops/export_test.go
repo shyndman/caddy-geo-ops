@@ -1,7 +1,7 @@
 package ops
 
 import (
-	"github.com/ubiuser/caddy-geo-ops/internal/update"
+	"github.com/shyndman/caddy-geo-ops/internal/update"
 )
 
 func (o *Ops) Updater() *update.Updater {

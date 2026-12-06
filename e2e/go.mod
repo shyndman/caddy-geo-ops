@@ -1,16 +1,16 @@
-module github.com/ubiuser/caddy-geo-ops/e2e
+module github.com/shyndman/caddy-geo-ops/e2e
 
 go 1.27.3
 
 // Separate module so the plugin's go.mod stays free of the Caddy server /
 // caddytest dependency tree. The plugin itself isn't published, so it is sourced
 // from the parent directory; external deps come from the proxy.
-replace github.com/ubiuser/caddy-geo-ops => ../
+replace github.com/shyndman/caddy-geo-ops => ../
 
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/stretchr/testify v1.12.1
-	github.com/ubiuser/caddy-geo-ops v0.0.0
+	github.com/shyndman/caddy-geo-ops v0.0.0
 )
 
 require (

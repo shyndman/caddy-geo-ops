@@ -8,8 +8,8 @@ import (
 	"github.com/caddyserver/caddy/v2/caddyconfig/caddyfile"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/ubiuser/caddy-geo-ops/app"
-	"github.com/ubiuser/caddy-geo-ops/internal/ops"
+	"github.com/shyndman/caddy-geo-ops/app"
+	"github.com/shyndman/caddy-geo-ops/internal/ops"
 	"go.uber.org/zap/zaptest"
 )
 

@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/ubiuser/caddy-geo-ops/internal/db"
+	"github.com/shyndman/caddy-geo-ops/internal/db"
 )
 
 func TestKey(t *testing.T) {

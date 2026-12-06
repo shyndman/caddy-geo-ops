@@ -7,7 +7,7 @@ layout — see [CLAUDE.md](CLAUDE.md).
 ## Getting started
 
 ```sh
-git clone --recursive https://github.com/ubiuser/caddy-geo-ops
+git clone --recursive https://github.com/shyndman/caddy-geo-ops
 # already cloned without --recursive? fetch the fixtures submodule:
 make submodule
 ```
@@ -68,7 +68,7 @@ you change user-facing behaviour or conventions.
 
 Releases are git tags (`vX.Y.Z`, [semver](https://semver.org/)). Pushing a tag publishes a
 GitHub Release with generated notes. The **tag is the release** — users pin it via
-`xcaddy build --with github.com/ubiuser/caddy-geo-ops@vX.Y.Z`; no binaries are attached,
+`xcaddy build --with github.com/shyndman/caddy-geo-ops@vX.Y.Z`; no binaries are attached,
 since a plugin is composed into Caddy by the user via `xcaddy`.
 
 ## License

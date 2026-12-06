@@ -23,8 +23,8 @@ import (
 	"time"
 
 	"github.com/maxmind/geoipupdate/v7/client"
-	"github.com/ubiuser/caddy-geo-ops/internal/db"
-	"github.com/ubiuser/caddy-geo-ops/internal/logfields"
+	"github.com/shyndman/caddy-geo-ops/internal/db"
+	"github.com/shyndman/caddy-geo-ops/internal/logfields"
 	"go.uber.org/zap"
 )
 

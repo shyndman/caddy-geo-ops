@@ -9,8 +9,8 @@ import (
 	"os"
 
 	"github.com/oschwald/maxminddb-golang/v2"
-	"github.com/ubiuser/caddy-geo-ops/internal/db"
-	"github.com/ubiuser/caddy-geo-ops/internal/replacers"
+	"github.com/shyndman/caddy-geo-ops/internal/db"
+	"github.com/shyndman/caddy-geo-ops/internal/replacers"
 )
 
 type (

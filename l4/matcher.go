@@ -13,7 +13,7 @@ import (
 	"github.com/caddyserver/caddy/v2"
 	"github.com/caddyserver/caddy/v2/caddyconfig/caddyfile"
 	"github.com/mholt/caddy-l4/layer4"
-	"github.com/ubiuser/caddy-geo-ops/app"
+	"github.com/shyndman/caddy-geo-ops/app"
 	"go.uber.org/zap"
 )
 
